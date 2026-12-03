@@ -35,6 +35,9 @@
     "typescript": "^5"
   },
   "overrides": {
+    "jwks-rsa": {
+      "jose": "4.15.9"
+    },
     "@firebase/firestore": {
       "@grpc/grpc-js": "1.14.7"
     },
